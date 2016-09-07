@@ -24,10 +24,10 @@
 
 ###Base phase:
 
-User Features
-Login with CSUMB student email and password
-Display two text input fields with following values:
-Student CSUMB email
+######User Features
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Login with CSUMB student email and password
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Display two text input fields with following values:
+* Student CSUMB email
 Student CSUMB password
 A selection field to select:
 “Mentor ME!”
