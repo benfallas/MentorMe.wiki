@@ -26,9 +26,7 @@ The staging phase consists of setting up the ground for our coding environment. 
 
 ######User Features
 * Login with CSUMB student email and password
-* Display two text input fields with following values:
-- Student CSUMB email
--Student CSUMB password
+* 
 
 Mentor can create account
 Save name, last name, contact info
