@@ -20,6 +20,7 @@ The main goal is to finish base phase because it meets all the requirements for 
 
 
 ###Staging phase:
+
 #####Description: 
 
 The staging phase consists of setting up the ground for our coding environment. During this phase the team will take the time to set up the tools listed under Tool set up. 
@@ -34,6 +35,8 @@ The staging phase consists of setting up the ground for our coding environment. 
 ###Base phase:
 
 #####Description:
+
+The base phase will introduce main features of MentorMe. At the end of this stage the user should be able to login to the app using their @csumb.edu email and with their csumb password. Once logged in the user should be able to view a list of topics available. When the user clicks on a topic (e.g. Algorithms), the user should be able to see a list of mentor available for that topic (in this case Algorithms). When the user clicks on a mentor (e.g. Bob) the user will be able to see the mentor's contact info (in this case Bob's email address and hours available).
 
 
 ######User Features
