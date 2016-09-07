@@ -69,6 +69,6 @@ The *augmentation phase* will expand on the *base phase* by introducing more fea
 
 ######Weakness / mitigation
 
-A huge weakness of this phase is the size of the features that are listed here. There might not be enough time to implement all features 
+A huge weakness of this phase is the amount of time that each feature would take from start to finish. Due to this problem the team will only work on one feature at a time and release the feature only if it is done.
 
 ###Monitoring phase:
