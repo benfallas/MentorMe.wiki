@@ -23,6 +23,7 @@ The staging phase consists of setting up the ground for our coding environment. 
 * Jenkins
 * Fabric
 * Charles Proxy
+
 ###Base phase:
 
 ######User Features
