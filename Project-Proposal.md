@@ -52,8 +52,23 @@ The *base phase* will introduce main features of MentorMe. At the end of this st
 
 ######Weakness / mitigation
 
-A weakness for this phase is that students are able to edit their own topic titles, there is a possibility for inappropriate comment on the app. As a mitigation plan for this phase we are planning on adding a feature that will enable students to report inappropriate contents. 
+A weakness of *base phase* is that students are able to edit their own topic titles, there is a possibility for inappropriate comment on the app. As a mitigation plan for this phase we are planning on adding a feature that will enable students to report inappropriate contents. 
 
 ###Augmentation phase:
+
+#####Description: 
+
+The *augmentation phase* will expand on the *base phase* by introducing more features to the app. By the end of this phase the topics will be categorized in terms of the most searched topic by the user. For example, if Bob is always searching of Algorithms then it would be best to put Algorithms at the top of the topics listed. Another feature that will be available by the end of this phase is allowing the user's to edit their account. Furthermore, enabling students and mentors to rate one another is another ambitious goal. Rating and ranking will allow the best mentors and students to stay on the app. 
+
+######User Features
+
+* Categorize
+* edit profile
+* rate mentor/student
+* ranking
+
+######Weakness / mitigation
+
+A huge weakness of this phase is the size of the features that are listed here. There might not be enough time to implement all features 
 
 ###Monitoring phase:
