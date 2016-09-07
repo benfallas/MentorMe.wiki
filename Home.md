@@ -2,11 +2,11 @@ MentorMe
 Project Overview
 Mobile application CSUMB students can use to find mentors for specific course topics. MentorMe will allow students to mentor one another on different topics (e.g. Algorithms). A student taking an Algorithms class will be able to log in to MentorMe and find a mentor for Algorithms. By clicking on the mentor’s name, the student will be able to see the mentor’s contact info, and time’s available.
 
-Approvers/Team members:
-bensanchez@csumb.edu
-elgandara@csumb.edu
-jocortez@csumb.edu
-salramirez@csumb.edu
+Approvers/Team members: <br>
+bensanchez@csumb.edu <br>
+elgandara@csumb.edu <br>
+jocortez@csumb.edu <br>
+salramirez@csumb.edu <br>
 
 Project Description
 MentorMe is broken down into four development phases: staging phase, base phase, augmentation phase, and  monitoring phase. The decision to split this project into four different stages is due to time constriction that we have in order to meet the project requirements. 
