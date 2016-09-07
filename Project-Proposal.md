@@ -50,6 +50,10 @@ The *base phase* will introduce main features of MentorMe. At the end of this st
 * Ability to search by topics on the list of topics page
 * Ability to search by mentors on the list of mentors page.
 
+######Weakness / mitigation
+
+A weakness for this phase is that students are able to edit their own topic titles, there is a possibility for inappropriate comment on the app. As a mitigation plan for this phase we are planning on adding a feature that will enable students to report inappropriate contents. 
+
 ###Augmentation phase:
 
 ###Monitoring phase:
