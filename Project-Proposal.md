@@ -78,7 +78,7 @@ A huge weakness of this phase is the amount of time that each feature would take
 * Jenkins starts running as soon as a new diff is created 
 * Login screen that enables users to sign in with CSUMB credentials.
 
-If project runs behind schedule, the size of the *base phase* will be increased and so will the size of the *augmentation phase*. 
+If project runs behind schedule, the size of the *base phase* will be increased and so will the size of the *augmentation phase*. <br>
 If project runs ahead of schedule, the team will begin working on the *base phase*.
 
 
@@ -89,5 +89,5 @@ If project runs ahead of schedule, the team will begin working on the *base phas
 * User is able to search for mentor.
 * User is able to view mentor contact info.
 
-If project runs behind schedule, then the ability to search by topics and mentor will be reduced.
+If project runs behind schedule, then the ability to search by topics and mentor will be reduced. <br>
 If project runs ahead of schedule, then the team will begin working on the *augmentation phase*
