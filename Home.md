@@ -1,8 +1,8 @@
-MentorMe
-Project Overview
-Mobile application CSUMB students can use to find mentors for specific course topics. MentorMe will allow students to mentor one another on different topics (e.g. Algorithms). A student taking an Algorithms class will be able to log in to MentorMe and find a mentor for Algorithms. By clicking on the mentor’s name, the student will be able to see the mentor’s contact info, and time’s available.
+#MentorMe
+##Project Overview
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mobile application CSUMB students can use to find mentors for specific course topics. MentorMe will allow students to mentor one another on different topics (e.g. Algorithms). A student taking an Algorithms class will be able to log in to MentorMe and find a mentor for Algorithms. By clicking on the mentor’s name, the student will be able to see the mentor’s contact info, and time’s available.
 
-Approvers/Team members: <br>
+##Approvers/Team members: <br>
 bensanchez@csumb.edu <br>
 elgandara@csumb.edu <br>
 jocortez@csumb.edu <br>
