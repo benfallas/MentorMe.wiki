@@ -18,29 +18,23 @@ The main goal is to finish base phase because it meets all the requirements for 
 ###Staging phase:
 #####Description: 
 The staging phase consists of setting up the ground for our coding environment. During this phase the team will take the time to set up the tools listed under Tool set up. 
-	Tool set up:
-	
-	
-
+#####Tool set up:
+* AWS functionality
+* Jenkins
+* Fabric
+* Charles Proxy
 ###Base phase:
 
 ######User Features
 * Login with CSUMB student email and password
-* 
+* Save name, last name, contact info
+* Add topics/course to mentor
+* View a list of topics
+* View list of mentor for topic
+* View mentor’s contact info
+* Ability to search by topics on the list of topics page
+* Ability to search by mentors on the list of mentors page.
 
-Mentor can create account
-Save name, last name, contact info
-Add topics/course
-Hours available
-Student can view a list of topics
-When click on a topic:
-View list of mentor for that topic
-If click on a mentor
-View mentor’s contact info
-Hours available
-Ability to search by topics on the list of topics page
-Ability to search by mentors on the list of mentors page.
+###Augmentation phase:
 
-Augmentation phase:
-
-Monitoring phase:
+###Monitoring phase:
