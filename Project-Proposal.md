@@ -71,3 +71,23 @@ The *augmentation phase* will expand on the *base phase* by introducing more fea
 ######Weakness / mitigation
 
 A huge weakness of this phase is the amount of time that each feature would take from start to finish. Due to this problem the team will only work on one feature at a time and release the feature only if it is done. All team members will focus on one feature at a time.
+
+##Midpoint Milestone Goals (10/27)
+* The application is flowing with AWS 
+* Database saves information and data is retrieved to display on the mobile screen.
+* Jenkins starts running as soon as a new diff is created 
+* Login screen that enables users to sign in with CSUMB credentials.
+
+If project runs behind schedule, the size of the *base phase* will be increased and so will the size of the *augmentation phase*. 
+If project runs ahead of schedule, the team will begin working on the *base phase*.
+
+
+##Final Goals (12/1)
+* User is able to view topics. 
+* User is able to add topics. 
+* User is able to search by topics.
+* User is able to search for mentor.
+* User is able to view mentor contact info.
+
+If project runs behind schedule, then the ability to search by topics and mentor will be reduced.
+If project runs ahead of schedule, then the team will begin working on the *augmentation phase*
