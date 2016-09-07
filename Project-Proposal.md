@@ -58,7 +58,7 @@ A weakness of *base phase* is that students are able to edit their own topic tit
 
 #####Description: 
 
-The *augmentation phase* will expand on the *base phase* by introducing more features to the app. By the end of this phase the topics will be categorized in terms of the most searched topic by the user. For example, if Bob is always searching of Algorithms then it would be best to put Algorithms at the top of the topics listed. Another feature that will be available by the end of this phase is allowing the user's to edit their account. Furthermore, enabling students and mentors to rate one another is another ambitious goal. Rating and ranking will allow the best mentors and students to stay on the app. Adding analytics to MentorMe will also enable for system monitoring and decide by data that we gather from users, which features are been used the most.
+The *augmentation phase* will expand on the *base phase* by introducing more features to the app. By the end of this phase the topics will be categorized in terms of the most searched topic by the user. For example, if Bob is always searching of Algorithms then it would be best to put Algorithms at the top of the topics listed. Another feature that will be available by the end of this phase is allowing the user's to edit their account. Furthermore, enabling students and mentors to rate one another is another ambitious goal. Rating and ranking will allow the best mentors and students to stay on the app. Adding analytics to MentorMe will also enable for system monitoring and decide by data that we gather from users, which features are been used the most and judge by our data, if our changes are of any success.
 
 ######User Features
 
@@ -71,5 +71,3 @@ The *augmentation phase* will expand on the *base phase* by introducing more fea
 ######Weakness / mitigation
 
 A huge weakness of this phase is the amount of time that each feature would take from start to finish. Due to this problem the team will only work on one feature at a time and release the feature only if it is done. All team members will focus on one feature at a time.
-
-###Monitoring phase:
