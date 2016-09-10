@@ -29,8 +29,14 @@ The *staging phase* consists of setting up the ground for our coding environment
 
 * AWS functionality
 * Jenkins
+    * Provide continues integration. As soon as we create a new diff in Phabricator, we want to run our unit tests. 
 * Fabric
+     
+    * Provides the number of users on MentorMe as well as the number of crashes and the reason for those crashes.
+
 * Charles Proxy
+
+    * Provides insight in network call and responses. 
 
 ###Base phase:
 
