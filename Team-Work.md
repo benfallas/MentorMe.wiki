@@ -2,6 +2,13 @@ Our team uses Pivotal Tracker to create and assign tasks. We also communicate th
   * Team's [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1864209)
 
 ### Code Reviews
-  * [Endpoints for MentorMe API](http://csumbse.net/R14:ed996d65662799dc61646d0cf866a7abc21e0f58)
-  * [Serializable MentorMe Data Types](http://csumbse.net/R14:40d7fd6ae9761f03d829409e2fe73e62d34ab7d8)
-  * [Database Connection Classes](http://csumbse.net/R14:f1a082dbf55d902fce059bd8b53cd4bc937ec0fe)
+  * Android Client
+    * [Refactoring files to appropriate packages](http://csumbse.net/D148)
+    * [Cleaning Home Screen](http://csumbse.net/D112)
+    * [Refactoring Endpoint Call with Retrofit](http://csumbse.net/D156)
+    * [Adding Navigation Menu](http://csumbse.net/D128)
+  * Backend API
+    * [Endpoints for MentorMe API](http://csumbse.net/D151)
+    * [Serializable MentorMe Data Types](http://csumbse.net/D144)
+    * [Database Connection Classes](http://csumbse.net/D152)
+
