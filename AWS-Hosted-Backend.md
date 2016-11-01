@@ -5,6 +5,5 @@ The backend api is being hosted on AWS through elastic beanstalk.
 
 ### MentorMe API wiki page
 The MentorMe API endpoints are written using the Java library named Jersey. 
-
-[Wiki page](https://github.com/eliasargandara/mentorme-api/wiki)
-[Endpoints wiki page](https://github.com/eliasargandara/mentorme-api/wiki/2.2-Endpoints)
+  *[Wiki page](https://github.com/eliasargandara/mentorme-api/wiki)
+  *[Endpoints wiki page](https://github.com/eliasargandara/mentorme-api/wiki/2.2-Endpoints)
