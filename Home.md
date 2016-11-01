@@ -10,9 +10,9 @@ In order to populate mentors, MentorMe will allow students to add them selves as
 Furthermore, Stuart would also be able to add his contact information if this is the first time he is adding himself as a mentor. Contact information includes first name, last name, student email, and phone number as optional.
 
 <h3> MentorMe Mockup </h3>
-<https://csumb.mybalsamiq.com/projects/studentmentor/startScreen>
+  * [Balsamiq Mockup Start Screen](https://csumb.mybalsamiq.com/projects/studentmentor/startScreen)
 
 
 <h2> Project Requirements </h2>
 The following document contains a list of requirements that have been foreseen for MentorMe to function properly.
-<https://drive.google.com/open?id=0B7mtaD4wVDoWSko5RzJCd3FHX2s>
+  * [Project Requirements](https://drive.google.com/open?id=0B7mtaD4wVDoWSko5RzJCd3FHX2s)
