@@ -1,7 +1,6 @@
 ### AWS URL
 The backend api is being hosted on AWS through elastic beanstalk.
-
-[Backend API URL](http://mentorme-api-2.us-west-2.elasticbeanstalk.com/)
+  * [Backend API URL](http://mentorme-api-2.us-west-2.elasticbeanstalk.com/)
 
 ### MentorMe API wiki page
 The MentorMe API endpoints are written using the Java library named Jersey. 
