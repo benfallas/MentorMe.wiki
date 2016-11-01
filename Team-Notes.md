@@ -35,3 +35,15 @@ Allowed users to log in with csumb gmail account.
 - Salvador & Benito: Organized the classes and refactored the front end code
 - Jozy: Remodeled our database schema to allow for multiple school compatibility.
 
+###10/31/16
+- Eliazar:
+Implemented the structure of the MentorMe endpoints
+Created mock data in the decided format that is returned through the endpoints
+- Salvador: 
+Working on Navigation Menu Button and logout button inside the Navigation menu
+- Benito: 
+    - Fixed CircleCi Configuration
+    - Imported Dagger 2 Library for dependency injection
+    - Successfully hit an endpoint and display response on Subjects screen.
+    - Importing Retrofit Library in order to refactor code for hitting an endpoint.
+- Jozy: Pushing the databaseWrapper file and the a couple of unit tests to test our dynamoDB interactions
