@@ -30,10 +30,24 @@ Created Ec2 instance in order to host phabricator because the phabricator accoun
 Allowed users to log in with csumb gmail account.
 - Jozy: Working on what database schema suits are project best
 
+
 ###10/17/16
 - Eliazar: Setup example endpoints with Google App Engine
 - Salvador & Benito: Organized the classes and refactored the front end code
 - Jozy: Remodeled our database schema to allow for multiple school compatibility.
+
+###10/10/16
+- Salvador: Started working with Benito on the front end
+- Benito: Allowed users to sign in with csumb account (using using google sign-in)
+Working on refactoring the front end code
+- Jozy: Created the database connection file and a junit test to test the connectivity.
+
+
+###10/24/16
+- Salvador & Benito: Created Homescreen toolbar and Navigation Menu
+- Salvador: Working on creating the Navigation Menu Button
+- Jozy: Created Database connection file and table creation files
+
 
 ###10/31/16
 - Eliazar:
