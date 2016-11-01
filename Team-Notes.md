@@ -29,3 +29,9 @@ Created Ec2 instance in order to host phabricator because the phabricator accoun
 - Benito: Has allowed users to log in
 Allowed users to log in with csumb gmail account.
 - Jozy: Working on what database schema suits are project best
+
+###10/17/16
+- Eliazar: Setup example endpoints with Google App Engine
+- Salvador & Benito: Organized the classes and refactored the front end code
+- Jozy: Remodeled our database schema to allow for multiple school compatibility.
+
