@@ -1,3 +1,0 @@
-# MentorMe Wireframes
-### Login Progression Screens
-<img src="https://github.com/jozycortez/MentorMeImages/blob/master/startScreen.png" width="200" height="400"/> <img src="https://github.com/jozycortez/MentorMeImages/blob/master/Login.png" width="200" height="400"/> <img src="https://github.com/jozycortez/MentorMeImages/blob/master/NotCSUMB.png" width="200" height="400"/> <img src="https://github.com/jozycortez/MentorMeImages/blob/master/Course%20Selection%20Screen.png" width="200" height="400"/>
