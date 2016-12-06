@@ -18,7 +18,7 @@ NOTE: The main goal was to meet the core functionalities found in Base Phase.
 
 - Login with CSUMB student email and password 100%
 - Save name, last name, contact info 20%
-- Add topics/course to mentor 0%
+- Add topics/course to mentor 100%
 - View a list of topics 100%
 - View list of mentor for topic 100%
 - View mentor’s contact info 100%
